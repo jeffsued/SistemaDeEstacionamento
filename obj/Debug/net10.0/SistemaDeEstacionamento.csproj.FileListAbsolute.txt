@@ -1,0 +1,14 @@
+C:\Users\jeffsued\SistemaDeEstacionamento\bin\Debug\net10.0\SistemaDeEstacionamento.exe
+C:\Users\jeffsued\SistemaDeEstacionamento\bin\Debug\net10.0\SistemaDeEstacionamento.deps.json
+C:\Users\jeffsued\SistemaDeEstacionamento\bin\Debug\net10.0\SistemaDeEstacionamento.runtimeconfig.json
+C:\Users\jeffsued\SistemaDeEstacionamento\bin\Debug\net10.0\SistemaDeEstacionamento.dll
+C:\Users\jeffsued\SistemaDeEstacionamento\bin\Debug\net10.0\SistemaDeEstacionamento.pdb
+C:\Users\jeffsued\SistemaDeEstacionamento\obj\Debug\net10.0\SistemaDeEstacionamento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jeffsued\SistemaDeEstacionamento\obj\Debug\net10.0\SistemaDeEstacionamento.AssemblyInfoInputs.cache
+C:\Users\jeffsued\SistemaDeEstacionamento\obj\Debug\net10.0\SistemaDeEstacionamento.AssemblyInfo.cs
+C:\Users\jeffsued\SistemaDeEstacionamento\obj\Debug\net10.0\SistemaDeEstacionamento.csproj.CoreCompileInputs.cache
+C:\Users\jeffsued\SistemaDeEstacionamento\obj\Debug\net10.0\SistemaDeEstacionamento.dll
+C:\Users\jeffsued\SistemaDeEstacionamento\obj\Debug\net10.0\refint\SistemaDeEstacionamento.dll
+C:\Users\jeffsued\SistemaDeEstacionamento\obj\Debug\net10.0\SistemaDeEstacionamento.pdb
+C:\Users\jeffsued\SistemaDeEstacionamento\obj\Debug\net10.0\SistemaDeEstacionamento.genruntimeconfig.cache
+C:\Users\jeffsued\SistemaDeEstacionamento\obj\Debug\net10.0\ref\SistemaDeEstacionamento.dll
